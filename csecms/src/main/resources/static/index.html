@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IIUC FSE Course Management API</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+        .container {
+            margin-top: 40px;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            transition: 0.3s;
+        }
+        a {
+            text-decoration: none;
+        }
+        .project-title {
+            font-weight: bold;
+            font-size: 22px;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container-fluid">
+        <span class="navbar-brand project-title">
+            IIUC FSE Course Management API
+        </span>
+    </div>
+</nav>
+
+<div class="container">
+    <h3 class="mb-4 text-center">Department Dashboard</h3>
+
+    <div class="row g-4">
+
+        <!-- CSE -->
+        <div class="col-md-4">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">CSE</h5>
+                    <p class="card-text">Access CSE Department Data</p>
+                    <a href="http://localhost:8080/cse/students" target="_blank" class="btn btn-primary mb-2">All Students</a>
+                    <a href="http://localhost:8080/cse/students/100" target="_blank" class="btn btn-secondary mb-2">Student</a>
+                    <a href="http://localhost:8080/cse/teachers" target="_blank" class="btn btn-success mb-2">All Teachers</a>
+                    <a href="http://localhost:8080/cse/staffs" target="_blank" class="btn btn-warning mb-2">All Staff</a>
+                    <a href="http://localhost:8080/cse/courses" target="_blank" class="btn btn-info mb-2">All Courses</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- EEE -->
+        <div class="col-md-4">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">EEE</h5>
+                    <p class="card-text">Access EEE Department Data</p>
+                    <a href="http://localhost:8080/eee/students" target="_blank" class="btn btn-primary mb-2">All Students</a>
+                    <a href="http://localhost:8080/eee/students/100" target="_blank" class="btn btn-secondary mb-2">Student</a>
+                    <a href="http://localhost:8080/eee/teachers" target="_blank" class="btn btn-success mb-2">All Teachers</a>
+                    <a href="http://localhost:8080/eee/staffs" target="_blank" class="btn btn-warning mb-2">All Staff</a>
+                    <a href="http://localhost:8080/eee/courses" target="_blank" class="btn btn-info mb-2">All Courses</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- CIVIL -->
+        <div class="col-md-4">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">CIVIL</h5>
+                    <p class="card-text">Access CIVIL Department Data</p>
+                    <a href="http://localhost:8080/civil/students" target="_blank" class="btn btn-primary mb-2">All Students</a>
+                    <a href="http://localhost:8080/civil/students/100" target="_blank" class="btn btn-secondary mb-2">Student</a>
+                    <a href="http://localhost:8080/civil/teachers" target="_blank" class="btn btn-success mb-2">All Teachers</a>
+                    <a href="http://localhost:8080/civil/staffs" target="_blank" class="btn btn-warning mb-2">All Staff</a>
+                    <a href="http://localhost:8080/civil/courses" target="_blank" class="btn btn-info mb-2">All Courses</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- CCE -->
+        <div class="col-md-4">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">CCE</h5>
+                    <p class="card-text">Access CCE Department Data</p>
+                    <a href="http://localhost:8080/cce/students" target="_blank" class="btn btn-primary mb-2">All Students</a>
+                    <a href="http://localhost:8080/cce/students/100" target="_blank" class="btn btn-secondary mb-2">Student</a>
+                    <a href="http://localhost:8080/cce/teachers" target="_blank" class="btn btn-success mb-2">All Teachers</a>
+                    <a href="http://localhost:8080/cce/staffs" target="_blank" class="btn btn-warning mb-2">All Staff</a>
+                    <a href="http://localhost:8080/cce/courses" target="_blank" class="btn btn-info mb-2">All Courses</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- ETE -->
+        <div class="col-md-4">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">ETE</h5>
+                    <p class="card-text">Access ETE Department Data</p>
+                    <a href="http://localhost:8080/ete/students" target="_blank" class="btn btn-primary mb-2">All Students</a>
+                    <a href="http://localhost:8080/ete/students/100" target="_blank" class="btn btn-secondary mb-2">Student</a>
+                    <a href="http://localhost:8080/ete/teachers" target="_blank" class="btn btn-success mb-2">All Teachers</a>
+                    <a href="http://localhost:8080/ete/staffs" target="_blank" class="btn btn-warning mb-2">All Staff</a>
+                    <a href="http://localhost:8080/ete/courses" target="_blank" class="btn btn-info mb-2">All Courses</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- PHARMACY -->
+        <div class="col-md-4">
+            <div class="card shadow-sm border-success">
+                <div class="card-body">
+                    <h5 class="card-title">PHARMACY</h5>
+                    <p class="card-text">Access Pharmacy Department Data</p>
+                    <a href="http://localhost:8080/pharmacy/students" target="_blank" class="btn btn-primary mb-2">All Students</a>
+                    <a href="http://localhost:8080/pharmacy/students/100" target="_blank" class="btn btn-secondary mb-2">Student</a>
+                    <a href="http://localhost:8080/pharmacy/teachers" target="_blank" class="btn btn-success mb-2">All Teachers</a>
+                    <a href="http://localhost:8080/pharmacy/staffs" target="_blank" class="btn btn-warning mb-2">All Staff</a>
+                    <a href="http://localhost:8080/pharmacy/courses" target="_blank" class="btn btn-info mb-2">All Courses</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
